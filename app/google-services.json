@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "732872866901",
+    "project_id": "it-python",
+    "storage_bucket": "it-python.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732872866901:android:dfd4a40a3843094db7e8dc",
+        "android_client_info": {
+          "package_name": "com.example.itpython"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCbnuhj85eHHP0TwlgbFH5Uc26pUiBWrQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

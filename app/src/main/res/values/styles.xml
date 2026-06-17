@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#180A35</item>
+        <item name="colorPrimaryDark">#471D9B</item>
+    </style>
+</resources>

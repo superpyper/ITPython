@@ -1,0 +1,449 @@
+kotlin version: 2.0.21
+error message: org.jetbrains.kotlin.backend.common.BackendException: Backend Internal error: Exception during IR lowering
+File being compiled: C:/Pythooon/app/src/main/java/com/example/itpython/MainActivity7.kt
+The root cause java.lang.RuntimeException was thrown at: org.jetbrains.kotlin.backend.jvm.codegen.FunctionCodegen.generate(FunctionCodegen.kt:47)
+	at org.jetbrains.kotlin.backend.common.CodegenUtil.reportBackendException(CodegenUtil.kt:253)
+	at org.jetbrains.kotlin.backend.common.CodegenUtil.reportBackendException$default(CodegenUtil.kt:236)
+	at org.jetbrains.kotlin.backend.common.phaser.PerformByIrFilePhase.invokeSequential(performByIrFile.kt:65)
+	at org.jetbrains.kotlin.backend.common.phaser.PerformByIrFilePhase.invoke(performByIrFile.kt:52)
+	at org.jetbrains.kotlin.backend.common.phaser.PerformByIrFilePhase.invoke(performByIrFile.kt:38)
+	at org.jetbrains.kotlin.backend.common.phaser.NamedCompilerPhase.phaseBody(CompilerPhase.kt:166)
+	at org.jetbrains.kotlin.backend.common.phaser.AbstractNamedCompilerPhase.invoke(CompilerPhase.kt:113)
+	at org.jetbrains.kotlin.backend.common.phaser.CompositePhase.invoke(PhaseBuilders.kt:27)
+	at org.jetbrains.kotlin.backend.common.phaser.CompositePhase.invoke(PhaseBuilders.kt:14)
+	at org.jetbrains.kotlin.backend.common.phaser.NamedCompilerPhase.phaseBody(CompilerPhase.kt:166)
+	at org.jetbrains.kotlin.backend.common.phaser.AbstractNamedCompilerPhase.invoke(CompilerPhase.kt:113)
+	at org.jetbrains.kotlin.backend.common.phaser.CompilerPhaseKt.invokeToplevel(CompilerPhase.kt:62)
+	at org.jetbrains.kotlin.backend.jvm.JvmIrCodegenFactory.invokeCodegen(JvmIrCodegenFactory.kt:371)
+	at org.jetbrains.kotlin.codegen.CodegenFactory.generateModule(CodegenFactory.kt:47)
+	at org.jetbrains.kotlin.backend.jvm.JvmIrCodegenFactory.generateModuleInFrontendIRMode(JvmIrCodegenFactory.kt:433)
+	at org.jetbrains.kotlin.cli.jvm.compiler.pipeline.JvmCompilerPipelineKt.generateCodeFromIr(jvmCompilerPipeline.kt:246)
+	at org.jetbrains.kotlin.cli.jvm.compiler.pipeline.JvmCompilerPipelineKt.compileModulesUsingFrontendIrAndLightTree(jvmCompilerPipeline.kt:142)
+	at org.jetbrains.kotlin.cli.jvm.K2JVMCompiler.doExecute(K2JVMCompiler.kt:148)
+	at org.jetbrains.kotlin.cli.jvm.K2JVMCompiler.doExecute(K2JVMCompiler.kt:43)
+	at org.jetbrains.kotlin.cli.common.CLICompiler.execImpl(CLICompiler.kt:103)
+	at org.jetbrains.kotlin.cli.common.CLICompiler.execImpl(CLICompiler.kt:49)
+	at org.jetbrains.kotlin.cli.common.CLITool.exec(CLITool.kt:101)
+	at org.jetbrains.kotlin.incremental.IncrementalJvmCompilerRunner.runCompiler(IncrementalJvmCompilerRunner.kt:464)
+	at org.jetbrains.kotlin.incremental.IncrementalJvmCompilerRunner.runCompiler(IncrementalJvmCompilerRunner.kt:73)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.doCompile(IncrementalCompilerRunner.kt:506)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.compileImpl(IncrementalCompilerRunner.kt:423)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.tryCompileIncrementally$lambda$9$compile(IncrementalCompilerRunner.kt:249)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.tryCompileIncrementally(IncrementalCompilerRunner.kt:267)
+	at org.jetbrains.kotlin.incremental.IncrementalCompilerRunner.compile(IncrementalCompilerRunner.kt:120)
+	at org.jetbrains.kotlin.daemon.CompileServiceImplBase.execIncrementalCompiler(CompileServiceImpl.kt:675)
+	at org.jetbrains.kotlin.daemon.CompileServiceImplBase.access$execIncrementalCompiler(CompileServiceImpl.kt:92)
+	at org.jetbrains.kotlin.daemon.CompileServiceImpl.compile(CompileServiceImpl.kt:1660)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(Unknown Source)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Unknown Source)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Unknown Source)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Unknown Source)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(Unknown Source)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(Unknown Source)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(Unknown Source)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.RuntimeException: Exception while generating code for:
+FUN name:createFullscreenControls visibility:private modality:FINAL <> ($this:com.example.itpython.MainActivity7, parent:android.widget.RelativeLayout) returnType:kotlin.Unit
+  $this: VALUE_PARAMETER name:<this> type:com.example.itpython.MainActivity7
+  VALUE_PARAMETER name:parent index:0 type:android.widget.RelativeLayout
+  BLOCK_BODY
+    SET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:fullscreenControlsContainer type:android.widget.LinearLayout? visibility:private' type=kotlin.Unit origin=null
+      receiver: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+      value: CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.LinearLayout origin=null
+        <T>: android.widget.LinearLayout
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.LinearLayout' type=android.widget.LinearLayout origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.LinearLayout, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$8 (): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.LinearLayout, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+    VAR name:playBtn type:android.widget.Button [val]
+      CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.Button origin=null
+        <T>: android.widget.Button
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.Button' type=android.widget.Button origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.Button, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$11 (this$0: com.example.itpython.MainActivity7): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.Button, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+            this$0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+    VAR name:pauseBtn type:android.widget.Button [val]
+      CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.Button origin=null
+        <T>: android.widget.Button
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.Button' type=android.widget.Button origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.Button, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$14 (this$0: com.example.itpython.MainActivity7): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.Button, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+            this$0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+    VAR name:closeBtn type:android.widget.Button [val]
+      CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.Button origin=null
+        <T>: android.widget.Button
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.Button' type=android.widget.Button origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.Button, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$17 (this$0: com.example.itpython.MainActivity7): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.Button, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+            this$0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.LinearLayout' type=kotlin.Unit origin=null
+      $this: CALL 'public final fun CHECK_NOT_NULL <T0> (arg0: T0 of kotlin.internal.ir.CHECK_NOT_NULL?): {T0 of kotlin.internal.ir.CHECK_NOT_NULL & Any} declared in kotlin.internal.ir' type=android.widget.LinearLayout origin=EXCLEXCL
+        <T0>: android.widget.LinearLayout
+        arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:fullscreenControlsContainer type:android.widget.LinearLayout? visibility:private' type=android.widget.LinearLayout? origin=null
+          receiver: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+      p0: GET_VAR 'val playBtn: android.widget.Button [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.Button origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.LinearLayout' type=kotlin.Unit origin=null
+      $this: CALL 'public final fun CHECK_NOT_NULL <T0> (arg0: T0 of kotlin.internal.ir.CHECK_NOT_NULL?): {T0 of kotlin.internal.ir.CHECK_NOT_NULL & Any} declared in kotlin.internal.ir' type=android.widget.LinearLayout origin=EXCLEXCL
+        <T0>: android.widget.LinearLayout
+        arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:fullscreenControlsContainer type:android.widget.LinearLayout? visibility:private' type=android.widget.LinearLayout? origin=null
+          receiver: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+      p0: GET_VAR 'val pauseBtn: android.widget.Button [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.Button origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.LinearLayout' type=kotlin.Unit origin=null
+      $this: CALL 'public final fun CHECK_NOT_NULL <T0> (arg0: T0 of kotlin.internal.ir.CHECK_NOT_NULL?): {T0 of kotlin.internal.ir.CHECK_NOT_NULL & Any} declared in kotlin.internal.ir' type=android.widget.LinearLayout origin=EXCLEXCL
+        <T0>: android.widget.LinearLayout
+        arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:fullscreenControlsContainer type:android.widget.LinearLayout? visibility:private' type=android.widget.LinearLayout? origin=null
+          receiver: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+      p0: GET_VAR 'val closeBtn: android.widget.Button [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.Button origin=null
+    VAR name:fullscreenSeekBar type:android.widget.SeekBar [val]
+      CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.SeekBar origin=null
+        <T>: android.widget.SeekBar
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.SeekBar' type=android.widget.SeekBar origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.SeekBar, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$19 (this$0: com.example.itpython.MainActivity7): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.SeekBar, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+            this$0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+    VAR name:timeContainer type:android.widget.LinearLayout [val]
+      CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.LinearLayout origin=null
+        <T>: android.widget.LinearLayout
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.LinearLayout' type=android.widget.LinearLayout origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.LinearLayout, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$21 ($fullscreenSeekBar: android.widget.SeekBar): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.LinearLayout, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+            $fullscreenSeekBar: GET_VAR 'val fullscreenSeekBar: android.widget.SeekBar [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.SeekBar origin=null
+    VAR name:currentTimeFull type:android.widget.TextView [val]
+      CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.TextView origin=null
+        <T>: android.widget.TextView
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.TextView' type=android.widget.TextView origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.TextView, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$22 (): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.TextView, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+    VAR name:separator type:android.widget.TextView [val]
+      CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.TextView origin=null
+        <T>: android.widget.TextView
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.TextView' type=android.widget.TextView origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.TextView, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$23 (): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.TextView, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+    VAR name:durationFull type:android.widget.TextView [val]
+      CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.TextView origin=null
+        <T>: android.widget.TextView
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: @[FlexibleNullability] android.content.Context?) declared in android.widget.TextView' type=android.widget.TextView origin=null
+          p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.TextView, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$24 (this$0: com.example.itpython.MainActivity7): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.TextView, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+            this$0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.LinearLayout' type=kotlin.Unit origin=null
+      $this: GET_VAR 'val timeContainer: android.widget.LinearLayout [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.LinearLayout origin=null
+      p0: GET_VAR 'val currentTimeFull: android.widget.TextView [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.TextView origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.LinearLayout' type=kotlin.Unit origin=null
+      $this: GET_VAR 'val timeContainer: android.widget.LinearLayout [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.LinearLayout origin=null
+      p0: GET_VAR 'val separator: android.widget.TextView [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.TextView origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.LinearLayout' type=kotlin.Unit origin=null
+      $this: GET_VAR 'val timeContainer: android.widget.LinearLayout [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.LinearLayout origin=null
+      p0: GET_VAR 'val durationFull: android.widget.TextView [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.TextView origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.RelativeLayout' type=kotlin.Unit origin=null
+      $this: GET_VAR 'parent: android.widget.RelativeLayout declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.RelativeLayout origin=null
+      p0: GET_VAR 'val fullscreenSeekBar: android.widget.SeekBar [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.SeekBar origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.RelativeLayout' type=kotlin.Unit origin=null
+      $this: GET_VAR 'parent: android.widget.RelativeLayout declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.RelativeLayout origin=null
+      p0: GET_VAR 'val timeContainer: android.widget.LinearLayout [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.LinearLayout origin=null
+    CALL 'public open fun addView (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in android.widget.RelativeLayout' type=kotlin.Unit origin=null
+      $this: GET_VAR 'parent: android.widget.RelativeLayout declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.RelativeLayout origin=null
+      p0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:fullscreenControlsContainer type:android.widget.LinearLayout? visibility:private' type=android.widget.LinearLayout? origin=null
+        receiver: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+    VAR name:updateFullscreenUI type:com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> [val]
+      BLOCK type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=OBJECT_LITERAL
+        CLASS CLASS name:<no name provided> modality:FINAL visibility:local superTypes:[java.lang.Runnable]
+          $this: VALUE_PARAMETER INSTANCE_RECEIVER name:<this> type:com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>
+          CONSTRUCTOR visibility:public/*package*/ <> (this$0:com.example.itpython.MainActivity7, $fullscreenSeekBar:android.widget.SeekBar, $currentTimeFull:android.widget.TextView) returnType:com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> [primary]
+            VALUE_PARAMETER BOUND_RECEIVER_PARAMETER name:this$0 index:0 type:com.example.itpython.MainActivity7
+            VALUE_PARAMETER BOUND_VALUE_PARAMETER name:$fullscreenSeekBar index:1 type:android.widget.SeekBar
+            VALUE_PARAMETER BOUND_VALUE_PARAMETER name:$currentTimeFull index:2 type:android.widget.TextView
+            BLOCK_BODY
+              SET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:this$0 type:com.example.itpython.MainActivity7 visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=kotlin.Unit origin=INITIALIZER_OF_FIELD_FOR_CAPTURED_VALUE
+                receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                value: GET_VAR 'this$0: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.<init>' type=com.example.itpython.MainActivity7 origin=null
+              SET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:$fullscreenSeekBar type:android.widget.SeekBar visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=kotlin.Unit origin=INITIALIZER_OF_FIELD_FOR_CAPTURED_VALUE
+                receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                value: GET_VAR '$fullscreenSeekBar: android.widget.SeekBar declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.<init>' type=android.widget.SeekBar origin=null
+              SET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:$currentTimeFull type:android.widget.TextView visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=kotlin.Unit origin=INITIALIZER_OF_FIELD_FOR_CAPTURED_VALUE
+                receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                value: GET_VAR '$currentTimeFull: android.widget.TextView declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.<init>' type=android.widget.TextView origin=null
+              DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () [primary] declared in kotlin.Any'
+              BLOCK type=kotlin.Unit origin=null
+          FUN name:run visibility:public modality:OPEN <> ($this:com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>) returnType:kotlin.Unit
+            overridden:
+              public abstract fun run (): kotlin.Unit declared in java.lang.Runnable
+            $this: VALUE_PARAMETER name:<this> type:com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>
+            BLOCK_BODY
+              WHEN type=kotlin.Unit origin=IF
+                BRANCH
+                  if: CALL 'public final fun ANDAND (arg0: kotlin.Boolean, arg1: kotlin.Boolean): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=null
+                    arg0: CALL 'public final fun access$isFullscreen$p ($this: com.example.itpython.MainActivity7): kotlin.Boolean declared in com.example.itpython.MainActivity7' type=kotlin.Boolean origin=null
+                      $this: GET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:this$0 type:com.example.itpython.MainActivity7 visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=com.example.itpython.MainActivity7 origin=null
+                        receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                    arg1: CALL 'public final fun not (): kotlin.Boolean [operator] declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+                      $this: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                        arg0: CALL 'public final fun access$getFullscreenContainer$p ($this: com.example.itpython.MainActivity7): android.widget.RelativeLayout? declared in com.example.itpython.MainActivity7' type=android.widget.RelativeLayout? origin=null
+                          $this: GET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:this$0 type:com.example.itpython.MainActivity7 visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=com.example.itpython.MainActivity7 origin=null
+                            receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                        arg1: CONST Null type=kotlin.Nothing? value=null
+                  then: COMPOSITE type=kotlin.Unit origin=null
+                    BLOCK type=kotlin.Boolean origin=null
+                      VAR name:currentPos type:kotlin.Int [val]
+                        CALL 'public open fun getCurrentPosition (): kotlin.Int declared in android.widget.VideoView' type=kotlin.Int origin=GET_PROPERTY
+                          $this: BLOCK type=android.widget.VideoView origin=FOLDED_ELVIS
+                            WHEN type=android.widget.VideoView origin=FOLDED_ELVIS
+                              BRANCH
+                                if: COMPOSITE type=kotlin.Boolean origin=null
+                                  VAR IR_TEMPORARY_VARIABLE name:tmp0 type:android.widget.VideoView? [val]
+                                    CALL 'public final fun access$getVideoView$p ($this: com.example.itpython.MainActivity7): android.widget.VideoView? declared in com.example.itpython.MainActivity7' type=android.widget.VideoView? origin=null
+                                      $this: GET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:this$0 type:com.example.itpython.MainActivity7 visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=com.example.itpython.MainActivity7 origin=null
+                                        receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                                  CALL 'public final fun not (): kotlin.Boolean [operator] declared in kotlin.Boolean' type=kotlin.Boolean origin=null
+                                    $this: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=null
+                                      arg0: GET_VAR 'val tmp0: android.widget.VideoView? [val] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=android.widget.VideoView? origin=null
+                                      arg1: CONST Null type=kotlin.Nothing? value=null
+                                then: GET_VAR 'val tmp0: android.widget.VideoView? [val] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=android.widget.VideoView? origin=null
+                              BRANCH
+                                if: CONST Boolean type=kotlin.Boolean value=true
+                                then: BLOCK type=kotlin.Unit origin=null
+                                  CALL 'public final fun throwUninitializedPropertyAccessException (propertyName: kotlin.String): kotlin.Unit declared in kotlin.jvm.internal.Intrinsics' type=kotlin.Unit origin=null
+                                    propertyName: CONST String type=kotlin.String value="videoView"
+                      CALL 'public open fun setProgress (p0: kotlin.Int): kotlin.Unit [fake_override] declared in android.widget.SeekBar' type=kotlin.Unit origin=EQ
+                        $this: GET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:$fullscreenSeekBar type:android.widget.SeekBar visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=android.widget.SeekBar origin=null
+                          receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                        p0: GET_VAR 'val currentPos: kotlin.Int [val] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=kotlin.Int origin=null
+                      CALL 'public final fun setText (p0: @[FlexibleNullability] kotlin.CharSequence?): kotlin.Unit declared in android.widget.TextView' type=kotlin.Unit origin=EQ
+                        $this: GET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:$currentTimeFull type:android.widget.TextView visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=android.widget.TextView origin=null
+                          receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                        p0: CALL 'public final fun format (format: kotlin.String, vararg args: kotlin.Any?): kotlin.String [inline] declared in kotlin.text.StringsKt' type=kotlin.String origin=null
+                          $receiver: GET_FIELD 'FIELD FIELD_FOR_OBJECT_INSTANCE name:INSTANCE type:kotlin.String.Companion visibility:public [final,static] declared in kotlin.String.Companion' type=kotlin.String.Companion origin=null
+                          format: CONST String type=kotlin.String value="%02d:%02d"
+                          args: BLOCK type=kotlin.Array<out kotlin.Any?> origin=null
+                            VAR IR_TEMPORARY_VARIABLE name:tmp0 type:kotlin.Array<out kotlin.Any?> [val]
+                              CALL 'public final fun arrayOfNulls <T> (size: kotlin.Int): kotlin.Array<T of kotlin.arrayOfNulls?> declared in kotlin' type=kotlin.Array<out kotlin.Any?> origin=null
+                                <T>: kotlin.Any?
+                                size: CONST Int type=kotlin.Int value=2
+                            CALL 'public final fun set (index: kotlin.Int, value: T of kotlin.Array): kotlin.Unit [operator] declared in kotlin.Array' type=kotlin.Unit origin=null
+                              $this: GET_VAR 'val tmp0: kotlin.Array<out kotlin.Any?> [val] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=kotlin.Array<out kotlin.Any?> origin=null
+                              index: CONST Int type=kotlin.Int value=0
+                              value: CALL 'public final fun div (other: kotlin.Int): kotlin.Int [operator] declared in kotlin.Int' type=kotlin.Int origin=DIV
+                                $this: CALL 'public final fun div (other: kotlin.Int): kotlin.Int [operator] declared in kotlin.Int' type=kotlin.Int origin=DIV
+                                  $this: GET_VAR 'val currentPos: kotlin.Int [val] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=kotlin.Int origin=null
+                                  other: CONST Int type=kotlin.Int value=1000
+                                other: CONST Int type=kotlin.Int value=60
+                            CALL 'public final fun set (index: kotlin.Int, value: T of kotlin.Array): kotlin.Unit [operator] declared in kotlin.Array' type=kotlin.Unit origin=null
+                              $this: GET_VAR 'val tmp0: kotlin.Array<out kotlin.Any?> [val] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=kotlin.Array<out kotlin.Any?> origin=null
+                              index: CONST Int type=kotlin.Int value=1
+                              value: CALL 'public final fun rem (other: kotlin.Int): kotlin.Int [operator] declared in kotlin.Int' type=kotlin.Int origin=PERC
+                                $this: CALL 'public final fun div (other: kotlin.Int): kotlin.Int [operator] declared in kotlin.Int' type=kotlin.Int origin=DIV
+                                  $this: GET_VAR 'val currentPos: kotlin.Int [val] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=kotlin.Int origin=null
+                                  other: CONST Int type=kotlin.Int value=1000
+                                other: CONST Int type=kotlin.Int value=60
+                            GET_VAR 'val tmp0: kotlin.Array<out kotlin.Any?> [val] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=kotlin.Array<out kotlin.Any?> origin=null
+                      CALL 'public final fun postDelayed (p0: @[EnhancedNullability] java.lang.Runnable, p1: kotlin.Long): kotlin.Boolean declared in android.os.Handler' type=kotlin.Boolean origin=null
+                        $this: CALL 'public final fun access$getHandler$p ($this: com.example.itpython.MainActivity7): android.os.Handler declared in com.example.itpython.MainActivity7' type=android.os.Handler origin=null
+                          $this: GET_FIELD 'FIELD FIELD_FOR_CAPTURED_VALUE name:this$0 type:com.example.itpython.MainActivity7 visibility:public/*package*/ [final] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=com.example.itpython.MainActivity7 origin=null
+                            receiver: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                        p0: GET_VAR '<this>: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>.run' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+                        p1: CONST Long type=kotlin.Long value=500
+                    COMPOSITE type=kotlin.Unit origin=null
+          FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN <> ($this:kotlin.Any, other:kotlin.Any?) returnType:kotlin.Boolean [fake_override,operator]
+            overridden:
+              public open fun equals (other: kotlin.Any?): kotlin.Boolean [fake_override,operator] declared in java.lang.Runnable
+            $this: VALUE_PARAMETER name:<this> type:kotlin.Any
+            VALUE_PARAMETER name:other index:0 type:kotlin.Any?
+          FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN <> ($this:kotlin.Any) returnType:kotlin.Int [fake_override]
+            overridden:
+              public open fun hashCode (): kotlin.Int [fake_override] declared in java.lang.Runnable
+            $this: VALUE_PARAMETER name:<this> type:kotlin.Any
+          FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN <> ($this:kotlin.Any) returnType:kotlin.String [fake_override]
+            overridden:
+              public open fun toString (): kotlin.String [fake_override] declared in java.lang.Runnable
+            $this: VALUE_PARAMETER name:<this> type:kotlin.Any
+          FIELD FIELD_FOR_CAPTURED_VALUE name:this$0 type:com.example.itpython.MainActivity7 visibility:public/*package*/ [final]
+          FIELD FIELD_FOR_CAPTURED_VALUE name:$fullscreenSeekBar type:android.widget.SeekBar visibility:public/*package*/ [final]
+          FIELD FIELD_FOR_CAPTURED_VALUE name:$currentTimeFull type:android.widget.TextView visibility:public/*package*/ [final]
+        BLOCK type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+          CONSTRUCTOR_CALL 'public/*package*/ constructor <init> (this$0: com.example.itpython.MainActivity7, $fullscreenSeekBar: android.widget.SeekBar, $currentTimeFull: android.widget.TextView) [primary] declared in com.example.itpython.MainActivity7.createFullscreenControls.<no name provided>' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=OBJECT_LITERAL
+            this$0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+            $fullscreenSeekBar: GET_VAR 'val fullscreenSeekBar: android.widget.SeekBar [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.SeekBar origin=null
+            $currentTimeFull: GET_VAR 'val currentTimeFull: android.widget.TextView [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.TextView origin=null
+    COMPOSITE type=kotlin.Unit origin=null
+      CALL 'public final fun post (p0: @[EnhancedNullability] java.lang.Runnable): kotlin.Boolean declared in android.os.Handler' type=kotlin.Boolean origin=null
+        $this: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:handler type:android.os.Handler visibility:private [final]' type=android.os.Handler origin=null
+          receiver: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        p0: GET_VAR 'val updateFullscreenUI: com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7.createFullscreenControls.<no name provided> origin=null
+      COMPOSITE type=kotlin.Unit origin=null
+    CALL 'public open fun setOnTouchListener (p0: @[FlexibleNullability] android.view.View.OnTouchListener?): kotlin.Unit [fake_override] declared in android.widget.RelativeLayout' type=kotlin.Unit origin=null
+      $this: GET_VAR 'parent: android.widget.RelativeLayout declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.RelativeLayout origin=null
+      p0: BLOCK type=android.view.View.OnTouchListener origin=LAMBDA
+        COMPOSITE type=kotlin.Unit origin=null
+        CALL 'public final fun <jvm-indy> <T> (dynamicCall: T of kotlin.jvm.internal.<jvm-indy>, bootstrapMethodHandle: kotlin.Any, vararg bootstrapMethodArguments: kotlin.Any): T of kotlin.jvm.internal.<jvm-indy> declared in kotlin.jvm.internal' type=android.view.View.OnTouchListener origin=null
+          <T>: android.view.View.OnTouchListener
+          dynamicCall: CALL 'public final fun onTouch (p0: com.example.itpython.MainActivity7, p1: android.widget.SeekBar, p2: android.widget.LinearLayout): android.view.View.OnTouchListener declared in kotlin.jvm.internal.invokeDynamic' type=android.view.View.OnTouchListener origin=null
+            p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+            p1: GET_VAR 'val fullscreenSeekBar: android.widget.SeekBar [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.SeekBar origin=null
+            p2: GET_VAR 'val timeContainer: android.widget.LinearLayout [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.LinearLayout origin=null
+          bootstrapMethodHandle: CALL 'public final fun <jvm-method-handle> (tag: kotlin.Int, owner: kotlin.String, name: kotlin.String, descriptor: kotlin.String, isInterface: kotlin.Boolean): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+            tag: CONST Int type=kotlin.Int value=6
+            owner: CONST String type=kotlin.String value="java/lang/invoke/LambdaMetafactory"
+            name: CONST String type=kotlin.String value="metafactory"
+            descriptor: CONST String type=kotlin.String value="(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            isInterface: CONST Boolean type=kotlin.Boolean value=false
+          bootstrapMethodArguments: VARARG type=kotlin.Array<kotlin.Any> varargElementType=kotlin.Any
+            CALL 'public final fun <jvm-original-method-type> (method: kotlin.Any): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+              method: RAW_FUNCTION_REFERENCE 'public abstract fun onTouch (p0: @[FlexibleNullability] android.view.View?, p1: @[FlexibleNullability] android.view.MotionEvent?): kotlin.Boolean declared in android.view.View.OnTouchListener' type=kotlin.Any
+            RAW_FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$26 (this$0: com.example.itpython.MainActivity7, $fullscreenSeekBar: android.widget.SeekBar, $timeContainer: android.widget.LinearLayout, <unused var>: @[FlexibleNullability] android.view.View?, <unused var>: @[FlexibleNullability] android.view.MotionEvent?): kotlin.Boolean declared in com.example.itpython.MainActivity7' type=kotlin.Any
+            CALL 'public final fun <jvm-original-method-type> (method: kotlin.Any): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+              method: RAW_FUNCTION_REFERENCE 'public abstract fun onTouch (p0: @[FlexibleNullability] android.view.View?, p1: @[FlexibleNullability] android.view.MotionEvent?): kotlin.Boolean [fake_override] declared in kotlin.jvm.internal.invokeDynamic.<fake>' type=kotlin.Any
+    COMPOSITE type=kotlin.Unit origin=null
+      CALL 'public final fun postDelayed (p0: @[EnhancedNullability] java.lang.Runnable, p1: kotlin.Long): kotlin.Boolean declared in android.os.Handler' type=kotlin.Boolean origin=null
+        $this: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:handler type:android.os.Handler visibility:private [final]' type=android.os.Handler origin=null
+          receiver: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+        p0: BLOCK type=java.lang.Runnable origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          CALL 'public final fun <jvm-indy> <T> (dynamicCall: T of kotlin.jvm.internal.<jvm-indy>, bootstrapMethodHandle: kotlin.Any, vararg bootstrapMethodArguments: kotlin.Any): T of kotlin.jvm.internal.<jvm-indy> declared in kotlin.jvm.internal' type=java.lang.Runnable origin=null
+            <T>: java.lang.Runnable
+            dynamicCall: CALL 'public final fun run (p0: com.example.itpython.MainActivity7, p1: android.widget.SeekBar, p2: android.widget.LinearLayout): java.lang.Runnable declared in kotlin.jvm.internal.invokeDynamic' type=java.lang.Runnable origin=null
+              p0: GET_VAR '<this>: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls' type=com.example.itpython.MainActivity7 origin=null
+              p1: GET_VAR 'val fullscreenSeekBar: android.widget.SeekBar [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.SeekBar origin=null
+              p2: GET_VAR 'val timeContainer: android.widget.LinearLayout [val] declared in com.example.itpython.MainActivity7.createFullscreenControls' type=android.widget.LinearLayout origin=null
+            bootstrapMethodHandle: CALL 'public final fun <jvm-method-handle> (tag: kotlin.Int, owner: kotlin.String, name: kotlin.String, descriptor: kotlin.String, isInterface: kotlin.Boolean): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+              tag: CONST Int type=kotlin.Int value=6
+              owner: CONST String type=kotlin.String value="java/lang/invoke/LambdaMetafactory"
+              name: CONST String type=kotlin.String value="metafactory"
+              descriptor: CONST String type=kotlin.String value="(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+              isInterface: CONST Boolean type=kotlin.Boolean value=false
+            bootstrapMethodArguments: VARARG type=kotlin.Array<kotlin.Any> varargElementType=kotlin.Any
+              CALL 'public final fun <jvm-original-method-type> (method: kotlin.Any): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+                method: RAW_FUNCTION_REFERENCE 'public abstract fun run (): kotlin.Unit declared in java.lang.Runnable' type=kotlin.Any
+              RAW_FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$27 (this$0: com.example.itpython.MainActivity7, $fullscreenSeekBar: android.widget.SeekBar, $timeContainer: android.widget.LinearLayout): kotlin.Unit declared in com.example.itpython.MainActivity7' type=kotlin.Any
+              CALL 'public final fun <jvm-original-method-type> (method: kotlin.Any): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+                method: RAW_FUNCTION_REFERENCE 'public abstract fun run (): kotlin.Unit [fake_override] declared in kotlin.jvm.internal.invokeDynamic.<fake>' type=kotlin.Any
+        p1: CONST Long type=kotlin.Long value=3000
+      COMPOSITE type=kotlin.Unit origin=null
+
+	at org.jetbrains.kotlin.backend.jvm.codegen.FunctionCodegen.generate(FunctionCodegen.kt:47)
+	at org.jetbrains.kotlin.backend.jvm.codegen.FunctionCodegen.generate$default(FunctionCodegen.kt:40)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ClassCodegen.generateMethodNode(ClassCodegen.kt:406)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ClassCodegen.generateMethod(ClassCodegen.kt:423)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ClassCodegen.generate(ClassCodegen.kt:168)
+	at org.jetbrains.kotlin.backend.jvm.FileCodegen.lower(JvmPhases.kt:39)
+	at org.jetbrains.kotlin.backend.common.phaser.PhaseFactoriesKt.createFilePhase$lambda$4(PhaseFactories.kt:71)
+	at org.jetbrains.kotlin.backend.common.phaser.PhaseBuildersKt$createSimpleNamedCompilerPhase$1.phaseBody(PhaseBuilders.kt:69)
+	at org.jetbrains.kotlin.backend.common.phaser.SimpleNamedCompilerPhase.phaseBody(CompilerPhase.kt:226)
+	at org.jetbrains.kotlin.backend.common.phaser.AbstractNamedCompilerPhase.invoke(CompilerPhase.kt:113)
+	at org.jetbrains.kotlin.backend.common.phaser.PerformByIrFilePhase.invokeSequential(performByIrFile.kt:62)
+	... 44 more
+Caused by: java.lang.RuntimeException: Exception while generating code for:
+FUN INLINE_LAMBDA name:createFullscreenControls$lambda$11 visibility:private modality:FINAL <> ($receiver:android.widget.Button, this$0:com.example.itpython.MainActivity7) returnType:kotlin.Unit
+  $receiver: VALUE_PARAMETER name:$this$apply type:android.widget.Button
+  VALUE_PARAMETER BOUND_VALUE_PARAMETER name:this$0 index:0 type:com.example.itpython.MainActivity7
+  BLOCK_BODY
+    VAR name:$i$a$-apply-MainActivity7$createFullscreenControls$playBtn$1 type:kotlin.Int [val]
+      CONST Int type=kotlin.Int value=0
+    CALL 'public final fun setText (p0: @[FlexibleNullability] kotlin.CharSequence?): kotlin.Unit [fake_override] declared in android.widget.Button' type=kotlin.Unit origin=EQ
+      $this: GET_VAR '$this$apply: android.widget.Button declared in com.example.itpython.MainActivity7.createFullscreenControls$lambda$11' type=android.widget.Button origin=null
+      p0: CONST String type=kotlin.String value="ПУСК"
+    CALL 'public open fun setTextSize (p0: kotlin.Float): kotlin.Unit [fake_override] declared in android.widget.Button' type=kotlin.Unit origin=EQ
+      $this: GET_VAR '$this$apply: android.widget.Button declared in com.example.itpython.MainActivity7.createFullscreenControls$lambda$11' type=android.widget.Button origin=null
+      p0: CONST Float type=kotlin.Float value=14.0
+    SET_FIELD 'FIELD IR_EXTERNAL_JAVA_DECLARATION_STUB name:textStyle type:kotlin.Int visibility:public [final,static] declared in android.R.attr' type=kotlin.Unit superQualifierSymbol=android.R.attr origin=EQ
+      value: CONST Int type=kotlin.Int value=1
+    CALL 'public open fun setBackgroundColor (p0: kotlin.Int): kotlin.Unit [fake_override] declared in android.widget.Button' type=kotlin.Unit origin=null
+      $this: GET_VAR '$this$apply: android.widget.Button declared in com.example.itpython.MainActivity7.createFullscreenControls$lambda$11' type=android.widget.Button origin=null
+      p0: CONST Int type=kotlin.Int value=0
+    CALL 'public open fun setTextColor (p0: kotlin.Int): kotlin.Unit [fake_override] declared in android.widget.Button' type=kotlin.Unit origin=null
+      $this: GET_VAR '$this$apply: android.widget.Button declared in com.example.itpython.MainActivity7.createFullscreenControls$lambda$11' type=android.widget.Button origin=null
+      p0: CONST Int type=kotlin.Int value=-1
+    CALL 'public open fun setLayoutParams (p0: @[FlexibleNullability] android.view.ViewGroup.LayoutParams?): kotlin.Unit [fake_override] declared in android.widget.Button' type=kotlin.Unit origin=EQ
+      $this: GET_VAR '$this$apply: android.widget.Button declared in com.example.itpython.MainActivity7.createFullscreenControls$lambda$11' type=android.widget.Button origin=null
+      p0: CALL 'public final fun apply <T> (block: @[ExtensionFunctionType] kotlin.Function1<T of kotlin.StandardKt.apply, kotlin.Unit>): T of kotlin.StandardKt.apply [inline] declared in kotlin.StandardKt' type=android.widget.LinearLayout.LayoutParams origin=null
+        <T>: android.widget.LinearLayout.LayoutParams
+        $receiver: CONSTRUCTOR_CALL 'public constructor <init> (p0: kotlin.Int, p1: kotlin.Int, p2: kotlin.Float) declared in android.widget.LinearLayout.LayoutParams' type=android.widget.LinearLayout.LayoutParams origin=null
+          p0: CONST Int type=kotlin.Int value=0
+          p1: CONST Int type=kotlin.Int value=50
+          p2: CONST Float type=kotlin.Float value=1.0
+        block: BLOCK type=@[ExtensionFunctionType] kotlin.Function1<android.widget.LinearLayout.LayoutParams, kotlin.Unit> origin=LAMBDA
+          COMPOSITE type=kotlin.Unit origin=null
+          FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$11$lambda$9 (): kotlin.Unit declared in com.example.itpython.MainActivity7' type=@[ExtensionFunctionType] kotlin.Function1<android.widget.LinearLayout.LayoutParams, kotlin.Unit> origin=INLINE_LAMBDA reflectionTarget=null
+    CALL 'public open fun setOnClickListener (p0: @[EnhancedNullability] android.view.View.OnClickListener?): kotlin.Unit [fake_override] declared in android.widget.Button' type=kotlin.Unit origin=null
+      $this: GET_VAR '$this$apply: android.widget.Button declared in com.example.itpython.MainActivity7.createFullscreenControls$lambda$11' type=android.widget.Button origin=null
+      p0: BLOCK type=android.view.View.OnClickListener origin=LAMBDA
+        COMPOSITE type=kotlin.Unit origin=null
+        CALL 'public final fun <jvm-indy> <T> (dynamicCall: T of kotlin.jvm.internal.<jvm-indy>, bootstrapMethodHandle: kotlin.Any, vararg bootstrapMethodArguments: kotlin.Any): T of kotlin.jvm.internal.<jvm-indy> declared in kotlin.jvm.internal' type=android.view.View.OnClickListener origin=null
+          <T>: android.view.View.OnClickListener
+          dynamicCall: CALL 'public final fun onClick (p0: com.example.itpython.MainActivity7): android.view.View.OnClickListener declared in kotlin.jvm.internal.invokeDynamic' type=android.view.View.OnClickListener origin=null
+            p0: GET_VAR 'this$0: com.example.itpython.MainActivity7 declared in com.example.itpython.MainActivity7.createFullscreenControls$lambda$11' type=com.example.itpython.MainActivity7 origin=null
+          bootstrapMethodHandle: CALL 'public final fun <jvm-method-handle> (tag: kotlin.Int, owner: kotlin.String, name: kotlin.String, descriptor: kotlin.String, isInterface: kotlin.Boolean): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+            tag: CONST Int type=kotlin.Int value=6
+            owner: CONST String type=kotlin.String value="java/lang/invoke/LambdaMetafactory"
+            name: CONST String type=kotlin.String value="metafactory"
+            descriptor: CONST String type=kotlin.String value="(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            isInterface: CONST Boolean type=kotlin.Boolean value=false
+          bootstrapMethodArguments: VARARG type=kotlin.Array<kotlin.Any> varargElementType=kotlin.Any
+            CALL 'public final fun <jvm-original-method-type> (method: kotlin.Any): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+              method: RAW_FUNCTION_REFERENCE 'public abstract fun onClick (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit declared in android.view.View.OnClickListener' type=kotlin.Any
+            RAW_FUNCTION_REFERENCE 'private final fun createFullscreenControls$lambda$11$lambda$10 (this$0: com.example.itpython.MainActivity7, it: @[FlexibleNullability] android.view.View?): kotlin.Unit declared in com.example.itpython.MainActivity7' type=kotlin.Any
+            CALL 'public final fun <jvm-original-method-type> (method: kotlin.Any): kotlin.Any declared in kotlin.jvm.internal' type=kotlin.Any origin=null
+              method: RAW_FUNCTION_REFERENCE 'public abstract fun onClick (p0: @[FlexibleNullability] android.view.View?): kotlin.Unit [fake_override] declared in kotlin.jvm.internal.invokeDynamic.<fake>' type=kotlin.Any
+
+	at org.jetbrains.kotlin.backend.jvm.codegen.FunctionCodegen.generate(FunctionCodegen.kt:47)
+	at org.jetbrains.kotlin.backend.jvm.codegen.IrSourceCompilerForInline.generateLambdaBody(IrSourceCompilerForInline.kt:67)
+	at org.jetbrains.kotlin.codegen.inline.ExpressionLambda.generateLambdaBody(LambdaInfo.kt:72)
+	at org.jetbrains.kotlin.backend.jvm.codegen.IrInlineCodegen.genValueAndPut(IrInlineCodegen.kt:100)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitCall$handleParameter(ExpressionCodegen.kt:616)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitCall(ExpressionCodegen.kt:644)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitCall(ExpressionCodegen.kt:138)
+	at org.jetbrains.kotlin.ir.expressions.IrCall.accept(IrCall.kt:24)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitVariable(ExpressionCodegen.kt:790)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitVariable(ExpressionCodegen.kt:138)
+	at org.jetbrains.kotlin.ir.declarations.IrVariable.accept(IrVariable.kt:36)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitStatementContainer(ExpressionCodegen.kt:579)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitBlockBody(ExpressionCodegen.kt:584)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitBlockBody(ExpressionCodegen.kt:138)
+	at org.jetbrains.kotlin.ir.expressions.IrBlockBody.accept(IrBlockBody.kt:20)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.generate(ExpressionCodegen.kt:240)
+	at org.jetbrains.kotlin.backend.jvm.codegen.FunctionCodegen.doGenerate(FunctionCodegen.kt:123)
+	at org.jetbrains.kotlin.backend.jvm.codegen.FunctionCodegen.generate(FunctionCodegen.kt:44)
+	... 54 more
+Caused by: java.lang.AssertionError: access of const val: SET_FIELD 'FIELD IR_EXTERNAL_JAVA_DECLARATION_STUB name:textStyle type:kotlin.Int visibility:public [final,static] declared in android.R.attr' type=kotlin.Unit superQualifierSymbol=android.R.attr origin=EQ
+  value: CONST Int type=kotlin.Int value=1
+
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitFieldAccess(ExpressionCodegen.kt:861)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitFieldAccess(ExpressionCodegen.kt:138)
+	at org.jetbrains.kotlin.ir.visitors.IrElementVisitor$DefaultImpls.visitSetField(IrElementVisitor.kt:206)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitSetField(ExpressionCodegen.kt:908)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitSetField(ExpressionCodegen.kt:138)
+	at org.jetbrains.kotlin.ir.expressions.IrSetField.accept(IrSetField.kt:21)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitStatementContainer(ExpressionCodegen.kt:579)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitBlockBody(ExpressionCodegen.kt:584)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.visitBlockBody(ExpressionCodegen.kt:138)
+	at org.jetbrains.kotlin.ir.expressions.IrBlockBody.accept(IrBlockBody.kt:20)
+	at org.jetbrains.kotlin.backend.jvm.codegen.ExpressionCodegen.generate(ExpressionCodegen.kt:240)
+	at org.jetbrains.kotlin.backend.jvm.codegen.FunctionCodegen.doGenerate(FunctionCodegen.kt:123)
+	at org.jetbrains.kotlin.backend.jvm.codegen.FunctionCodegen.generate(FunctionCodegen.kt:44)
+	... 71 more
+
+

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+        <!-- Основные оттенки для лекций -->
+    <color name="lecture_dark">#6A11CB</color>
+    <color name="lecture_medium">#8A2BE2</color>
+    <color name="lecture_light">#9370DB</color>
+
+        <!-- Основные оттенки для тестов -->
+    <color name="test_dark">#C154C1</color>
+    <color name="test_medium">#DA70D6</color>
+    <color name="test_light">#BA55D3</color>
+
+        <!-- Градиент для фона -->
+    <color name="gradient_start">#180A35</color>
+    <color name="gradient_end">#471D9B</color>
+</resources>

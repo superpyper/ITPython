@@ -1,0 +1,49 @@
+ЛЕКЦИЯ 7: ЛОГИЧЕСКИЕ ОПЕРАЦИИ
+
+Логические операторы
+
+and — логическое И (оба условия должны быть True)
+or  — логическое ИЛИ (хотя бы одно условие True)
+not — логическое НЕ (меняет True на False и наоборот)
+
+Таблица истинности
+
+and:
+True and True   = True
+True and False  = False
+False and False = False
+
+or:
+True or False   = True
+False or True   = True
+False or False  = False
+
+not:
+not True  = False
+not False = True
+
+Примеры
+
+5 > 3 and 10 < 5   -> False (10 < 5 ложно)
+5 > 3 or 10 < 5    -> True  (5 > 3 истинно)
+not (5 == 5)       -> False
+
+Логические значения
+
+Пустая строка ""        -> False
+Непустая строка "hello" -> True
+0                       -> False
+1                       -> True
+[] (пустой список)      -> False
+
+Пример кода
+
+age = 25
+has_license = True
+
+if age >= 18 and has_license:
+    print("Можно водить")
+
+if age < 18 or not has_license:
+    print("Нельзя водить")
+]]>
